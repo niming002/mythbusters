@@ -660,6 +660,8 @@ MythBusters.S2016E11.The.Reunion.1080p.AUS.AMZN.WEB-DL.H264.DDP-diu.mkv
 ./Non-48min:
 MythBusters.S2004E09.Best.Explosions.480i.DVD.REMUX.DD.2.0.MPEG2-JySzE.mkv
 00:43:52	1.19 GB
+MythBusters.S2006E19.Mega.Movie.Myths.480i.DVD.REMUX.DD.2.0.MPEG2-JySzE.mkv
+01:26:23	3.20 GB
 MythBusters.S2007E02.Pirate.Special.1080p.AMZN.WEBRip.DD2.0.x264-CasStudio.mkv
 01:27:51	9.14 GB
 MythBusters.S2007E05.Dog.Myths.1080p.AMZN.WEBRip.DD2.0.x264-CasStudio.mkv
