@@ -322,14 +322,14 @@ MythBusters.S2007E25.Air.Plane.Hour.576p.AMZN.WEB-DL.DDP.2.0.H.264-FLUX.mkv
 ./S2008:
 MythBusters.S2008E01.James.Bond.Special.Part.1 (AUS.Blu-ray)
 00:48:32	absence
-Mythbusters.S2008E02.Lead.Balloon.576p.AMZN.WEB-DL.DDP.2.0.H.264-FLUX.mkv
-00:48:45	0.94GB
+MythBusters.S2008E02.Lead.Balloon.1080p.WEB-DL.AAC2.0.h264-BTN.mkv
+00:48:30	1.80GB
 Mythbusters.S2008E03.Airplane.on.a.Conveyor.Belt.1080p.AMZN.WEBRip.DD2.0.x264-CasStudio.mkv
 00:48:31	4.30GB
 Mythbusters.S2008E04.James.Bond.Special.Part.2 (AUS.Blu-ray)
 00:48:32	absence
-MythBusters.S2008E05.Viewers.Special.2.576p.AMZN.WEB-DL.DDP.2.0.H.264-FLUX.mkv
-00:48:49	0.98GB
+MythBusters.S2008E05.Viewers.Special.2.1080p.WEB-DL.AAC2.0.h264-BTN.mkv
+00:48:30	1.72GB
 Mythbusters.S2008E06.MacGyver.Myths.1080p.AMZN.WEBRip.DD2.0.x264-CasStudio.mkv
 00:48:31	4.65GB
 MythBusters.S2008E07.Alaska.Special.1080p.AMZN.WEB-DL.DDP.2.0.H.264-FLUX.mkv
