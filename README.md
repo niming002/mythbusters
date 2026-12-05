@@ -270,14 +270,14 @@ MythBusters.S2006E28.22,000.Foot.Fall.1080p.AUS.AMZN.WEB-DL.H264.DDP-diu.mkv
 ./S2007:
 MythBusters.S2007E01.Hindenburg.Mystery.1080p.AMZN.WEBRip.DD2.0.x264-CasStudio.mkv
 00:48:31	4.82GB
-MythBusters.S2007E02.Pirate.Special.576p.AMZN.WEB-DL.DDP.2.0.H.264-FLUX.mkv
-01:34:31	2.00GB
+MythBusters.S2007E02.Pirate.Special.1080p.WEB-DL.AAC2.0.h264-BTN.mkv
+01:34:00	3.51GB
 MythBusters.S2007E03.Underwater.Car.Escape.1080p.AMZN.WEBRip.DD2.0.x264-CasStudio.mkv
 00:48:31	4.77GB
 MythBusters.S2007E04.Speed.Cameras.1080p.AMZN.WEBRip.DD2.0.x264-CasStudio.mkv
 00:48:31	4.65GB
-MythBusters.S2007E05.Dog.Myths.576p.AMZN.WEB-DL.DDP.2.0.H.264-FLUX.mkv
-00:48:48	1.07GB
+MythBusters.S2007E05.Dog.Myths.1080p.WEB-DL.AAC2.0.h264-BTN.mkv
+00:48:30	1.78GB
 MythBusters.S2007E06.More.Myths.Reopened.1080p.AMZN.WEBRip.DD2.0.x264-CasStudio.mkv
 00:48:31	4.51GB
 MythBusters.S2007E07.Voice.Flame.Extinguisher.576p.AMZN.WEB-DL.DDP.2.0.H.264-FLUX.mkv
@@ -304,8 +304,8 @@ MythBusters.S2007E17.Superhero.Hour.576p.AMZN.WEB-DL.DDP.2.0.H.264-FLUX.mkv
 00:48:48	1.01GB
 MythBusters.S2007E18.Myth.Evolution!.1080p.AMZN.WEBRip.DD2.0.x264-CasStudio.mkv
 00:48:31	4.36GB
-MythBusters.S2007E19.Trail.Blazers.576p.AMZN.WEB-DL.DDP.2.0.H.264-FLUX.mkv
-00:48:54	1.04GB
+MythBusters.S2007E19.Trail.Blazers.1080p.WEB-DL.AAC2.0.h264-BTN.mkv
+00:48:31	1.79GB
 MythBusters.S2007E20.Exploding.Water.Heater.1080p.AMZN.WEBRip.DD2.0.x264-CasStudio.mkv
 00:48:31	4.70GB
 MythBusters.S2007E21.Super.Sized.Myths!.576p.AMZN.WEB-DL.DDP.2.0.H.264-FLUX.mkv
