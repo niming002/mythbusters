@@ -612,6 +612,8 @@ MythBusters.S2015E03.The.A-Team.Special.1080p.AUS.AMZN.WEB-DL.H264.DDP-diu.mkv
 00:48:32	3.34GB
 MythBusters.S2015E04.Video.Games.Special.1080p.AUS.AMZN.WEB-DL.H264.DDP-diu.mkv
 00:48:32	3.38GB
+MythBusters.S2015E05.Transformers.720p.WATERMARK.AUBC.WEB-DL.x264.AAC.mkv
+00:49:03	1.03GB
 MythBusters.S2015E05.Transformers.1080p.Rus.Eng.mkv
 00:48:31	2.30GB
 MythBusters.S2015E06.San.Francisco.Drift.1080p.AUS.AMZN.WEB-DL.H264.DDP-diu.mkv
