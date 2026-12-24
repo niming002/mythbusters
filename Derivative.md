@@ -149,4 +149,45 @@ Mythbusters.There's.Your.Problem!.S03E09.Jet.Well.Soon.1080p.CAN.AMZN.WEB-DL.H26
 00:46:02	3.16 GB
 Mythbusters.There's.Your.Problem!.S03E10.Come.Fly.With.Me.1080p.CAN.AMZN.WEB-DL.H264.DDP-diu.mkv
 00:46:06	3.14 GB
+
+Mythbusters.There's.Your.Problem!.S04E01.Bad.Vibrations.1080p.WATERMARK.AUBC.WEB-DL.x264.AAC.mkv
+00:24:30	0.70 GB
+Mythbusters.There's.Your.Problem!.S04E02.Bizarre.Bodies.1080p.WATERMARK.AUBC.WEB-DL.x264.AAC.mkv
+00:24:30	0.70 GB
+Mythbusters.There's.Your.Problem!.S04E03.Curious.Cures.1080p.WATERMARK.AUBC.WEB-DL.x264.AAC.mkv
+00:24:30	0.72 GB
+Mythbusters.There's.Your.Problem!.S04E04.Fluid.Dynamics.1080p.WATERMARK.AUBC.WEB-DL.x264.AAC.mkv
+00:24:30	0.72 GB
+Mythbusters.There's.Your.Problem!.S04E05.Say.What.1080p.WATERMARK.AUBC.WEB-DL.x264.AAC.mkv
+00:24:28	0.71 GB
+Mythbusters.There's.Your.Problem!.S04E06.Get.a.Grip.1080p.WATERMARK.AUBC.WEB-DL.x264.AAC.mkv
+00:24:30	0.71 GB
+Mythbusters.There's.Your.Problem!.S04E07.Food.Fight.1080p.WATERMARK.AUBC.WEB-DL.x264.AAC.mkv
+00:24:30	0.72 GB
+Mythbusters.There's.Your.Problem!.S04E08.Jail.Break.1080p.WATERMARK.AUBC.WEB-DL.x264.AAC.mkv
+00:24:30	0.70 GB
+Mythbusters.There's.Your.Problem!.S04E09.Paper.Trail.1080p.WATERMARK.AUBC.WEB-DL.x264.AAC.mkv
+00:24:30	0.71 GB
+Mythbusters.There's.Your.Problem!.S04E10.Cooking.Conundrums.1080p.WATERMARK.AUBC.WEB-DL.x264.AAC.mkv
+00:24:30	0.70 GB
+Mythbusters.There's.Your.Problem!.S04E11.Light.Fantastic.1080p.WATERMARK.AUBC.WEB-DL.x264.AAC.mkv
+00:24:30	0.68 GB
+Mythbusters.There's.Your.Problem!.S04E12.Catapulted.To.Fame.1080p.WATERMARK.AUBC.WEB-DL.x264.AAC.mkv
+00:24:30	0.72 GB
+Mythbusters.There's.Your.Problem!.S04E13.That.Syncing.Feeling.1080p.WATERMARK.AUBC.WEB-DL.x264.AAC.mkv
+00:24:30	0.70 GB
+Mythbusters.There's.Your.Problem!.S04E14.Fully.Grown.1080p.WATERMARK.AUBC.WEB-DL.x264.AAC.mkv
+00:24:30	0.70 GB
+Mythbusters.There's.Your.Problem!.S04E15.Odour.Decoder.1080p.WATERMARK.AUBC.WEB-DL.x264.AAC.mkv
+00:24:30	0.72 GB
+Mythbusters.There's.Your.Problem!.S04E16.What.Floats.Your.Boat.1080p.WATERMARK.AUBC.WEB-DL.x264.AAC.mkv
+00:24:30	0.72 GB
+Mythbusters.There's.Your.Problem!.S04E17.Product.Safety.Science.1080p.WATERMARK.AUBC.WEB-DL.x264.AAC.mkv
+00:24:30	0.73 GB
+Mythbusters.There's.Your.Problem!.S04E18.Bug.Off.1080p.WATERMARK.AUBC.WEB-DL.x264.AAC.mkv
+00:24:30	0.70 GB
+Mythbusters.There's.Your.Problem!.S04E19.Glass.Class.1080p.WATERMARK.AUBC.WEB-DL.x264.AAC.mkv
+00:24:30	0.72 GB
+Mythbusters.There's.Your.Problem!.S04E20.Torque.'n'.Tension.1080p.WATERMARK.AUBC.WEB-DL.x264.AAC.mkv
+00:24:30	0.72 GB
 ```
